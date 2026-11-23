@@ -1,0 +1,48 @@
+.page-background {
+    display: flex;
+    align-items: center;
+    position: fixed;
+    width: 1920px;
+    height: 1080px;
+    angle: 0 deg;
+    opacity: 1;
+    background-color: white;
+}
+
+.bg-illustration {
+   position: absolute;
+   pointer-events: none;
+   user-select: none;
+   z-index: -1;
+}
+
+.bg-turtle {
+    width: 502px;
+    height: 502px;
+    top: 163px;
+    left: 174px;
+    angle: 0 deg;
+    opacity: 1;
+
+
+}
+
+.bg-shadow {
+    width: 1538px;
+    height: 769px;
+    top: 683px;
+    left: -247px;
+    angle: 0 deg;
+    opacity: 1;
+
+}
+
+.bg-selfiestick {
+    width: 704.1228637695312px;
+    height: 934.9647216796875px;
+    top: 163px;
+    left: 1221px;
+    angle: 0 deg;
+    opacity: 1;
+
+}
