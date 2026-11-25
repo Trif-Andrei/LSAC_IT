@@ -7,11 +7,23 @@
 }
 
 input{
-    height: 30%;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    font-weight: normal;
+    color: white;
+    padding-top: 15px;
+    padding-left: 25px;
+
+    height: 40%;
     width: 80%;
     border-width:0px;
-    border:none;
+    border: none;
     background: none;
+}
+
+input::placeholder {
+    color: white;
+    opacity: 1;
 }
 
 img{

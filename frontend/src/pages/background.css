@@ -1,48 +1,46 @@
 .page-background {
-    display: flex;
-    align-items: center;
-    position: fixed;
     width: 1920px;
     height: 1080px;
-    angle: 0 deg;
-    opacity: 1;
+    align-items: center;
+    position: fixed;
+    display: flex;
+    justify-content: center;
     background-color: white;
 }
 
-.bg-illustration {
-   position: absolute;
-   pointer-events: none;
-   user-select: none;
-   z-index: -1;
+.turtle {
+    position: absolute;
+
+    width: 350px;
+    height: 350px;
+    top: 250px;
+    left: 370px;
+    object-fit: contain;
+    z-index: 1;
 }
 
-.bg-turtle {
-    width: 502px;
-    height: 502px;
-    top: 163px;
-    left: 174px;
-    angle: 0 deg;
-    opacity: 1;
+.shadow {
+    position: absolute;
 
-
-}
-
-.bg-shadow {
-    width: 1538px;
+    width: 1200px;
     height: 769px;
-    top: 683px;
-    left: -247px;
-    angle: 0 deg;
-    opacity: 1;
 
+    bottom: -55px;
+    left: 150px;
+
+    object-fit: contain;
+    z-index: 0;
 }
 
-.bg-selfiestick {
-    width: 704.1228637695312px;
-    height: 934.9647216796875px;
-    top: 163px;
-    left: 1221px;
-    angle: 0 deg;
-    opacity: 1;
+.selfie-stick {
+    position: absolute;
 
+    width: 900px;
+    height: 700px;
+
+    top: 235px;
+    right: 20px;
+
+    object-fit: contain;
+    z-index: 0;
 }

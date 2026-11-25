@@ -1,5 +1,5 @@
 import "./Sign_Up.css"
-import "../background.css"
+import "./../background.css"
 import InputObraznic from "./input/input.jsx"
 import nameImage from "../../assets/name.png"
 import phoneImage from "../../assets/phone.png"
@@ -18,10 +18,9 @@ export default function SignUpPage() {
 
     return (
         <div className="page-background">
-            <img src={turtleImage} alt="" aria-hidden="true" className="bg-illustration bg-turtle" />
-            <img src={shadowImage} alt="" aria-hidden="true" className="bg-illustration bg-shadow" />
-            <img src={selfieStickImage} alt="" aria-hidden="true" className="bg-illustration bg-selfiestick" />
-
+            <img src={turtleImage} className="turtle" />
+            <img src={shadowImage} className="shadow" />
+            <img src={selfieStickImage} className="selfie-stick" />
             <div className="signup-container">
                 <div className="title-wrapper">
                     <p>Pregatit sa devii influencer IT?</p>
