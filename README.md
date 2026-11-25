@@ -1,1 +1,1 @@
-Am facut background-ul doar la sign-up 
+am facut pagina de sign-up fara bara de sus
