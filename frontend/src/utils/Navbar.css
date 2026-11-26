@@ -1,0 +1,81 @@
+.navbar {
+    width: 1411px;
+    height: 50px;
+    background-color: #304edb;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    z-index: 1000;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    padding-left: 0px;
+}
+
+.logo h2 {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.logo img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+    margin-left: 10px;
+    margin-bottom: 10px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Butoanele din dreapta */
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding-right: 30px;
+}
+
+.login-btn {
+    color: white;
+    text-decoration: none;
+    border: 1px solid white;
+    padding: 6px 15px;
+    border-radius: 2px;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    background-color: white;
+    color: #304edb;
+}
+
+.register-btn {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.register-btn:hover {
+    opacity: 0.7;
+}
+
+.search-btn {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.search-btn:hover {
+    opacity: 0.7;
+}

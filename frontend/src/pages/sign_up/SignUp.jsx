@@ -35,7 +35,7 @@ export default function SignUpPage() {
                 <div className="button-wrapper">
                     <button
                         onClick={() => {
-                            console.log(remembername, ">>>>", rememberPhon)
+                            console.log(remembername, ">>>>", rememberPhon,">>>>>",rememberEmail,">>>>>",rememberPassword)
                         }}
                     >
                         Sign Up
