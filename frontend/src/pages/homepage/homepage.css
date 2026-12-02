@@ -1,170 +1,168 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
-.home {
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+.homepage {
   width: 100%;
   min-height: 100vh;
-  background: white;
-  font-family: "Montserrat", sans-serif;
-  overflow-x: hidden;
+  background-color: white;
+  font-family: Montserrat, sans-serif;
 }
 
-/* ---------- NAVBAR ---------- */
-.navbar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  height: 64px;
-  padding: 0 40px;
-  background: #2b4fd8;
-  border-radius: 0 0 16px 16px;
-  color: white;
-}
-
-.navbar-left {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  font-weight: 700;
-  font-size: 18px;
-}
-
-.navbar-left img {
-  height: 32px;
-}
-
-.navbar-right {
-  display: flex;
-  gap: 40px;
-}
-
-.navbar-right a {
-  color: white;
-  text-decoration: none;
-  font-size: 14px;
-  font-weight: 600;
-}
-
-/* ---------- HERO ---------- */
 .hero {
+  width: 94%;
+  height: 335px;
+  margin: 20px auto 0;
+  border: 1px solid #999999;
+  border-radius: 20px;
   position: relative;
-  width: 100%;
-  height: 60vh;
-  min-height: 420px;
-  overflow: hidden;
 }
 
-/* chenarul de camera (colțuri) */
-.viewfinder {
+.turtle-top {
   position: absolute;
-  inset: 20px 30px 0 30px;
-  border: 2px solid #333;
-  border-bottom: none;
-  border-radius: 24px 24px 0 0;
-  pointer-events: none;
+  width: 175px;
+  height: auto;
+  top: 10px;
+  left: 7%;
 }
 
-.hero img,
-.bottom img {
+.selfie-top {
   position: absolute;
-  user-select: none;
-  pointer-events: none;
+  width: 250px;
+  height: auto;
+  top: 5px;
+  right: -15px;
 }
 
-.hero-turtle {
-  width: 24%;
-  top: 8%;
-  left: 8%;
-}
 
 .hero-logo {
   position: absolute;
-  top: 8%;
+  top: 55px;
   left: 50%;
   transform: translateX(-50%);
-  width: 22%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .hero-logo img {
-  position: static;
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+}
+
+.hero-logo h1 {
+  font-size: 46px;
+  font-weight: normal;
+  color: #222;
+  margin-top: 5px;
+  letter-spacing: 2px;
+}
+
+
+.welcome {
   width: 100%;
-}
-
-.hero-stick {
-  width: 24%;
-  top: 4%;
-  right: 4%;
-}
-
-.hero-char-left {
-  width: 16%;
-  bottom: -2%;
-  left: 12%;
-}
-
-.hero-char-mid {
-  width: 16%;
-  bottom: -4%;
-  left: 28%;
-}
-
-/* ---------- BANNER ---------- */
-.banner {
-  background: #2b4fd8;
-  padding: 24px 20px;
+  height: 65px;
+  background-color: #304bd8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
   text-align: center;
 }
 
-.banner h2 {
-  margin: 0;
+.welcome h2 {
   color: white;
-  font-size: clamp(18px, 2vw, 26px);
-  font-weight: 700;
-  line-height: 1.3;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 22px;
 }
 
-/* ---------- ZONA DE JOS ---------- */
-.bottom {
+
+.bottom-section {
+  width: 94%;
+  height: 300px;
+  margin: 0 auto;
   position: relative;
-  width: 100%;
-  height: 60vh;
-  min-height: 420px;
   overflow: hidden;
 }
 
-.bottom-stick {
-  width: 30%;
-  top: 6%;
-  left: 8%;
-  transform: scaleX(-1);   /* oglindit ca în design; scoate dacă nu e nevoie */
-}
-
-.bottom-turtle {
-  width: 22%;
-  top: 4%;
-  left: 47%;
-}
-
-.bottom-char {
-  width: 14%;
-  bottom: 8%;
-  right: 0;
-}
-
-.socials {
+.selfie-bottom {
   position: absolute;
-  bottom: 24px;
-  left: 50%;
-  transform: translateX(-50%);
-  display: flex;
-  gap: 32px;
-  z-index: 2;
+  width: 230px;
+  height: auto;
+  top: 25px;
+  left: 5%;
+  transform: rotate(180deg);
 }
 
-.socials a {
-  color: #2b4fd8;
-  font-size: 28px;
-  display: flex;
+.turtle-bottom {
+  position: absolute;
+  width: 175px;
+  height: auto;
+  top: 15px;
+  left: 48%;
 }
 
-.socials a:hover {
-  opacity: 0.7;
+
+.bottom-section {
+  width: 94%;
+  height: 300px;
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+}
+
+.selfie-bottom {
+  position: absolute;
+  width: 230px;
+  height: auto;
+  top: 25px;
+  left: 5%;
+  transform: rotate(180deg);
+}
+
+.turtle-bottom {
+  position: absolute;
+  width: 175px;
+  height: auto;
+  top: 15px;
+  left: 48%;
+}
+
+.hero {
+  overflow: visible;
+}
+
+.bottom-section {
+  overflow: hidden;
+}
+
+.social-icons {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  padding: 20px 0;
+}
+
+.social-icons a img {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.social-icons a img:hover {
+  transform: scale(1.2);
 }
