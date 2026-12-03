@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import './Navbar.css'
 import logo from "./../assets/logo.png"
 
@@ -5,25 +6,31 @@ function Navbar() {
     return (
         <nav className="navbar">
 
-            <div className="logo">
+            <Link to="/" className="logo">
                 <h2>Vlog</h2>
                 <img src={logo} alt="Logo" />
-            </div>
+            </Link>
 
-           <div className="nav-buttons">
-
-                  <a href="/search" className="search-btn">
+            <div className="nav-buttons">
+                <Link to="/search" className="search-btn">
                     Search
-                  </a>
+                </Link>
 
+                <Link to="/adauga-vlog" className="add-btn">
+                    Adaugă Vlog
+                </Link>
 
-                <a href="/login" className="login-btn">
+                <Link to="/profile" className="profile-btn">
+                    Profil
+                </Link>
+
+                <Link to="/sign-in" className="login-btn">
                     Login
-                </a>
+                </Link>
 
-                <a href="/register" className="register-btn">
+                <Link to="/sign-up" className="register-btn">
                     Register
-                </a>
+                </Link>
             </div>
 
         </nav>
