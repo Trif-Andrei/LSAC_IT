@@ -1,11 +1,8 @@
-
 import React from "react";
 import "./homepage.css";
 
-import turttleImg from "./../../assets/turttle.png";
-import mirrorImg from "./../../assets/mirror.png";
-import selfiestickImg from "./../../assets/selfiestick.png";
-import logoSvg from "./../../assets/logo.svg";
+import back from "./../../assets/background_up.png";
+import ground from "./../../assets/background_down.png";
 
 import Instagram from "./../../assets/icon-ig.png";
 import Twitch from "./../../assets/icon-twitch.png";
@@ -15,27 +12,12 @@ import Facebook from "./../../assets/icon-fb.png";
 function Homepage() {
   return (
     <div className="homepage">
-
-
       <section className="hero">
-
         <img
-          src={turttleImg}
-          className="turtle turtle-top"
-          alt="Turtle"
+          src={back}
+          className="hero-bg"
+          alt="IT Vlogs hero illustration"
         />
-
-        <img
-          src={selfiestickImg}
-          className="selfie selfie-top"
-          alt="Selfie stick"
-        />
-
-        <div className="hero-logo">
-          <img src={logoSvg} alt="Vlog IT logo" />
-          <h1>VLOGS</h1>
-        </div>
-
       </section>
 
       <section className="welcome">
@@ -47,41 +29,30 @@ function Homepage() {
       </section>
 
       <section className="bottom-section">
-
         <img
-          src={selfiestickImg}
-          className="selfie selfie-bottom"
-          alt="Selfie stick"
+          src={ground}
+          className="bottom-bg"
+          alt="IT Vlogs bottom illustration"
         />
 
-        <img
-          src={turttleImg}
-          className="turtle turtle-bottom"
-          alt="Turtle"
-        />
+        <div className="social-icons">
+          <a href="#" aria-label="Instagram">
+            <img src={Instagram} alt="Instagram" />
+          </a>
 
+          <a href="#" aria-label="Facebook">
+            <img src={Facebook} alt="Facebook" />
+          </a>
+
+          <a href="#" aria-label="Youtube">
+            <img src={Youtube} alt="Youtube" />
+          </a>
+
+          <a href="#" aria-label="Twitch">
+            <img src={Twitch} alt="Twitch" />
+          </a>
+        </div>
       </section>
-
-      <div className="social-icons">
-
-        <a href="#">
-          <img src={Instagram} alt="Instagram" />
-        </a>  
-
-        <a href="#">
-          <img src={Facebook} alt="Facebook" />
-        </a>
-
-        <a href="#">
-          <img src={Youtube} alt="Youtube" />
-        </a>
-
-        <a href="#">
-          <img src={Twitch} alt="Twitch" />
-        </a>
-
-      </div>  
-
     </div>
   );
 }

@@ -24,6 +24,7 @@ function App() {
           <Route path="/" element={<HomePage />} />
           <Route path="/search" element={<Search />} />
           <Route path="/profile" element={<Profile />} />
+          <Route path="/Adaugare_Vlog" element={<Adaugare_Vlog />} />
           <Route path="/sign-in" element={<SignInPage />} />
           <Route path="/sign-up" element={<SignUpPage />} />
           <Route path="/forgot-password" element={<ForgotPass />} />

@@ -1,168 +1,104 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 
-* {
+*,
+*::before,
+*::after {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-html, body, #root {
+html,
+body,
+#root {
   width: 100%;
-  height: 100%;
-  margin: 0;
+  min-height: 100%;
 }
 
 .homepage {
   width: 100%;
   min-height: 100vh;
-  background-color: white;
-  font-family: Montserrat, sans-serif;
+  background-color: #ffffff;
+  font-family: 'Montserrat', sans-serif;
+  display: flex;
+  flex-direction: column;
 }
 
 .hero {
-  width: 94%;
-  height: 335px;
-  margin: 20px auto 0;
-  border: 1px solid #999999;
-  border-radius: 20px;
   position: relative;
-}
-
-.turtle-top {
-  position: absolute;
-  width: 175px;
-  height: auto;
-  top: 10px;
-  left: 7%;
-}
-
-.selfie-top {
-  position: absolute;
-  width: 250px;
-  height: auto;
-  top: 5px;
-  right: -15px;
-}
-
-
-.hero-logo {
-  position: absolute;
-  top: 55px;
-  left: 50%;
-  transform: translateX(-50%);
+  width: 100%;
+  height: 360px;
+  overflow: hidden;
   display: flex;
-  flex-direction: column;
+  justify-content: center;
   align-items: center;
 }
 
-.hero-logo img {
-  width: 100px;
-  height: 100px;
+.hero-bg {
+  width: 100%;
+  max-width: 1120px;
+  height: 100%;
+  display: block;
   object-fit: contain;
 }
 
-.hero-logo h1 {
-  font-size: 46px;
-  font-weight: normal;
-  color: #222;
-  margin-top: 5px;
-  letter-spacing: 2px;
-}
-
-
 .welcome {
   width: 100%;
-  height: 65px;
+  min-height: 68px;
+  padding: 12px 20px;
   background-color: #304bd8;
   display: flex;
   justify-content: center;
   align-items: center;
   text-align: center;
+  z-index: 2;
 }
 
 .welcome h2 {
-  color: white;
-  font-size: 18px;
+  color: #ffffff;
+  font-size: clamp(16px, 1.9vw, 19px);
   font-weight: 600;
-  line-height: 22px;
+  line-height: 1.35;
 }
 
-
 .bottom-section {
-  width: 94%;
-  height: 300px;
-  margin: 0 auto;
   position: relative;
-  overflow: hidden;
-}
-
-.selfie-bottom {
-  position: absolute;
-  width: 230px;
-  height: auto;
-  top: 25px;
-  left: 5%;
-  transform: rotate(180deg);
-}
-
-.turtle-bottom {
-  position: absolute;
-  width: 175px;
-  height: auto;
-  top: 15px;
-  left: 48%;
-}
-
-
-.bottom-section {
-  width: 94%;
-  height: 300px;
-  margin: 0 auto;
-  position: relative;
-  overflow: hidden;
-}
-
-.selfie-bottom {
-  position: absolute;
-  width: 230px;
-  height: auto;
-  top: 25px;
-  left: 5%;
-  transform: rotate(180deg);
-}
-
-.turtle-bottom {
-  position: absolute;
-  width: 175px;
-  height: auto;
-  top: 15px;
-  left: 48%;
-}
-
-.hero {
-  overflow: visible;
-}
-
-.bottom-section {
-  overflow: hidden;
-}
-
-.social-icons {
   width: 100%;
+  height: 380px;
+  padding-bottom: 44px;
+  overflow: hidden;
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 30px;
-  padding: 20px 0;
+}
+
+.bottom-bg {
+  width: 100%;
+  max-width: 1120px;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+}
+
+.social-icons {
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 28px;
+  z-index: 3;
 }
 
 .social-icons a img {
-  width: 30px;
-  height: 30px;
+  width: 26px;
+  height: 26px;
   object-fit: contain;
-  transition: transform 0.3s ease;
+  transition: transform 0.25s ease;
 }
 
 .social-icons a img:hover {
-  transform: scale(1.2);
+  transform: scale(1.15);
 }
