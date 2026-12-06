@@ -16,9 +16,9 @@ const vlogsData = [
     views: '420 views',
     timeAgo: '12h ago',
     likes: 115,
-    tags: ['IT', 'SEDINTA'],
+    tags: ['IT', 'NUSTIU'],
     thumbnail: Poza1,
-    description: 'Stai putin ca ma gandesc... ba ejti neboon ce a iesit aici, habibi come to deploy pe vineri la 17:59.',
+    description: 'Cand te intreaba PM-ul cat dureaza task-ul si tu nu stii nici in ce repo suntem.',
     commentsCount: 10
   },
   {
@@ -29,7 +29,7 @@ const vlogsData = [
     likes: 64,
     tags: ['IT'],
     thumbnail: Poza2,
-    description: 'Cand mananci orez cu lapte si iti pica serverul de productie chiar in mijlocul demo-ului. N-am facut nimic sefu!',
+    description: 'Am rulat DELETE fara WHERE pe baza de date de productie. Macar acum se misca site-ul super repede.',
     commentsCount: 6
   },
   {
@@ -40,7 +40,7 @@ const vlogsData = [
     likes: 30,
     tags: ['IT'],
     thumbnail: null,
-    description: 'Nu se poate asa ceva, cine v-a lucrat aici domnule? Am dat git push --force si a disparut tot sprintul.',
+    description: 'Cine v-a lucrat aici domnule? Sunt 14 fisere index_final_v2_BUN.js in acelasi folder.',
     commentsCount: 4
   },
   {
@@ -51,7 +51,7 @@ const vlogsData = [
     likes: 30,
     tags: ['IT'],
     thumbnail: null,
-    description: 'Las-o ba ca merge asa, la mine pe localhost mergea blana. Daca pica, dam un restart si zicem ca a fost de la net.',
+    description: 'Daca nu da eroare in consola cand inchizi ochii, inseamna ca e gata de lansare.',
     commentsCount: 8
   },
   {
@@ -62,7 +62,7 @@ const vlogsData = [
     likes: 88,
     tags: ['MEME', 'RO'],
     thumbnail: null,
-    description: 'Ce ai facut Bobita, ai sters baza de date fara backup? Vorba aia: atat s-a putut, mergem inainte!',
+    description: 'Bobita a dat push direct pe main vineri la 17:58 si a plecat in concediu fara semnal.',
     commentsCount: 12
   },
   {
@@ -73,7 +73,7 @@ const vlogsData = [
     likes: 142,
     tags: ['IT', 'VIRAL'],
     thumbnail: null,
-    description: 'Nici n-am luat, nici n-am dat, doar am comentat 400 de linii de cod ca sa dispara eroarea din consola.',
+    description: 'Am pus un setTimeout de 5000ms ca sa se incarce API-ul si am trecut-o la optimizare de performanta.',
     commentsCount: 15
   }
 ];
@@ -87,7 +87,7 @@ const mostLikedData = [
     likes: 540,
     tags: ['IT', 'SPORT', 'prea multe buguri', 'hai ba'],
     thumbnail: Poza3,
-    description: 'Imi dai un leu sa-mi iau un fix la bug-ul asta? Ca deja ma uit la monitor ca pisica la 100 de lei de la buni.',
+    description: 'Imi dai un leu sa-mi iau o cafea, ca ma uit la stack trace-ul asta de 4 ore si tot nu pricep nimic.',
     commentsCount: 24
   },
   {
@@ -98,7 +98,7 @@ const mostLikedData = [
     likes: 412,
     tags: ['IT', 'SPORT'],
     thumbnail: Poza4,
-    description: 'Creierul meu la 3 dimineata incercand sa inteleaga ce a scris colegul acum 6 luni fara niciun comentariu.',
+    description: 'Cand faci un hotfix rapid in productie si strici alte 3 pagini care mergeau din 2019.',
     commentsCount: 19
   },
   {
@@ -109,7 +109,7 @@ const mostLikedData = [
     likes: 320,
     tags: ['IT', 'MEME'],
     thumbnail: Poza1,
-    description: 'Sefule, am rezolvat bug-ul! Bine, acum au aparut alte trei, dar ala principal nu mai e, sa moara Bibis!',
+    description: 'Am ascuns butonul din CSS ca sa nu mai poata da nimeni click pe el. Ticket inchis!',
     commentsCount: 11
   },
   {
@@ -120,7 +120,7 @@ const mostLikedData = [
     likes: 295,
     tags: ['IT', 'RO'],
     thumbnail: Poza2,
-    description: 'Cand compileaza codul din prima fara erori si nu stii daca esti geniu sau ai uitat sa salvezi fisierul.',
+    description: 'Cand nu ai nicio eroare la build si iti dai seama ca de fapt editai alt proiect.',
     commentsCount: 9
   }
 ];

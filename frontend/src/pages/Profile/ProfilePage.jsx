@@ -48,7 +48,6 @@ export default function ProfilePage() {
       const key = loggedInUserId ? `liked_vlogs_${loggedInUserId}` : "liked_vlogs";
       localStorage.setItem(key, JSON.stringify(likedVlogIds));
     } catch {
-      // ignorăm erorile de storage
     }
   }, [likedVlogIds, loggedInUserId]);
 
