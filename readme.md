@@ -103,7 +103,7 @@ Dezvoltarea aplicației a presupus mai multe iterații și rezolvarea unor provo
 ### 1. Upload-ul și gestionarea fișierelor video
 
 - **Problema:** Trimiterea fișierelor video din formularul `Adaugare_Vlog` către backend și corelarea lor cu înregistrările din MongoDB a generat erori inițiale de format și salvare.
-- **Rezolvare:** Am ajustat logica de preluare a fișierului în frontend și modul în care backend-ul procesează cererea, verificând ulterior datele salvate direct în MongoDB Compass.
+
 
 ### 2. Sincronizarea rutelelor și autentificării Frontend–Backend
 
