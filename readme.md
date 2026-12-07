@@ -110,7 +110,7 @@ Dezvoltarea aplicației a presupus mai multe iterații și rezolvarea unor provo
 - **Problema:** La conectarea paginilor `SignUp`, `Sign-in` și `Forgot-password` cu API-ul Express (`/api/signup`, `/api/login`), au apărut neconcordanțe între datele trimise din formulare și validările din backend.
 - **Rezolvare:** Am standardizat payload-urile JSON, am integrat `bcryptjs` pentru hashing-ul parolelor și am testat fiecare flux pas cu pas până la stabilizarea autentificării.
 
-### 3. Structurarea UI-ului și a componentelor React
+### 3. Frontend
 
 - **Problema:** Construirea interfeței (pagini, bare de navigare, input-uri custom, filtrarea pe tag-uri și secțiunea `Most Liked`) a necesitat mai multe refaceri de layout și CSS pentru a arăta coerent.
 - **Rezolvare:** Am abordat dezvoltarea iterativ: am pornit de la componente funcționale cu date de test/mock și am rafinat treptat stilurile și rutarea cu `react-router-dom`.
