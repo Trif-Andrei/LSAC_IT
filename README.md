@@ -14,12 +14,6 @@ Am utilizat o serie de tehnologii și librării:
 
 * **Baza de date:** MongoDB cu Mongoose (inspectată și gestionată local folosind MongoDB Compass).
 
-* **Auth & Securitate:** Rute dedicate pentru autentificare și recuperare cont (`SignUp`, `Sign-in`, `Forgot-password`).
-
-* **Fișiere & Media:** Upload de fișiere video în formularul de creare vlog (`Adaugare_Vlog`).
-
-* **Tooling & Control versiuni:** Git și GitHub (`Trif-Andrei/LSAC_IT`).
-
 ## Cum instalezi și rulezi aplicatia (Usage)
 
 Pentru a rula proiectul local, ai nevoie de Node.js instalat și de un server de MongoDB pornit.
@@ -111,21 +105,11 @@ Dezvoltarea aplicației a presupus mai multe iterații și rezolvarea unor provo
 
 * **Problema:** Trimiterea fișierelor video din formularul `Adaugare_Vlog` către backend și corelarea lor cu înregistrările din MongoDB a generat erori inițiale de format și salvare.
 
-* **Rezolvare:** Am ajustat logica de preluare a fișierului în frontend și modul în care backend-ul procesează cererea, verificând ulterior datele salvate direct în MongoDB Compass.
-
-### 2. Sincronizarea rutelor și autentificării Frontend–Backend
-
-* **Problema:** La conectarea paginilor `SignUp`, `Sign-in` și `Forgot-password` cu API-ul Express (`/api/signup`, `/api/login`), au apărut neconcordanțe între datele trimise din formulare și validările din backend.
-
-* **Rezolvare:** Am standardizat payload-urile JSON și am testat fiecare flux pas cu pas până la stabilizarea autentificării.
-
-### 3. Structurarea UI-ului și a componentelor React
+### 2. Elemente de frontend
 
 * **Problema:** Construirea interfeței (pagini, bare de navigare, input-uri custom, filtrarea pe tag-uri și secțiunea `Most Liked`) a necesitat mai multe refaceri de layout și CSS pentru a arăta coerent.
 
 * **Rezolvare:** Am abordat dezvoltarea iterativ: am pornit de la componente funcționale cu date de test/mock și am rafinat treptat stilurile și rutarea cu `react-router-dom`.
-
-### 4. Background-ul care dispărea în aplicație
 
 * **Problema:** Pe parcursul modificărilor de CSS și al structurării componentelor și rutelor din React, imaginea/stilul de background ajungea să nu se mai vadă pe anumite pagini (fie din cauza căilor relative ale imaginilor, fie pentru că containerele copil suprascriau fundalul sau nu aveau înălțimea corectă setată).
 
@@ -139,4 +123,4 @@ Dezvoltarea aplicației a presupus mai multe iterații și rezolvarea unor provo
 
 * **Autentificare:** Am învățat cum se gestionează fluxurile de înregistrare, autentificare și resetare a parolei între frontend și backend.
 
-* **Lucrul cu fișiere media și Debugging:** Am căpătat experiență practică în gestionarea upload-urilor de fișiere video, depanarea erorilor între frontend și backend, organizarea componentelor reutilizabile în React și menținerea unui cod curat folosind Git și GitHub.
+* **Lucrul cu fișiere media și Debugging:** Am căpătat experiență practică în depanarea erorilor între frontend și backend, organizarea componentelor reutilizabile în React și menținerea unui cod curat folosind Git și GitHub.
