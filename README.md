@@ -113,8 +113,6 @@ Dezvoltarea aplicației a presupus mai multe iterații și rezolvarea unor provo
 ### 3. Frontend
 
 - **Problema:** Construirea interfeței (pagini, bare de navigare, input-uri custom, filtrarea pe tag-uri și secțiunea `Most Liked`) a necesitat mai multe refaceri de layout și CSS pentru a arăta coerent.
-- **Rezolvare:** Am abordat dezvoltarea iterativ: am pornit de la componente funcționale cu date de test/mock și am rafinat treptat stilurile și rutarea cu `react-router-dom`.
-
+- **Rezolvare:** Am abordat dezvoltarea iterativ: am pornit de la componente funcționale cu date de test/mock și am rafinat treptat stilurile și rutarea cu `react-router-dom`. 
 - **Problema**: Pe parcursul modificărilor de CSS și al structurării componentelor și rutelor din React, imaginea/stilul de background ajungea să nu se mai vadă pe anumite pagini (fie din cauza căilor relative ale imaginilor, fie pentru că containerele copil suprascriau fundalul sau nu aveau înălțimea corectă setată).
-
 - **Rezolvare:** Am verificat ierarhia CSS, dimensiunile containerelor principale (min-height: 100vh) și modul de referențiere al resurselor statice pentru a mă asigura că background-ul rămâne vizibil pe toate paginile.
